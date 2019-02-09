@@ -1,4 +1,4 @@
 Welcome to the Vitabu wiki!
 
-USER STORIES
+A unique book borrowing app!
 
