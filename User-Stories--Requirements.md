@@ -1,90 +1,90 @@
 **Books**
 
-US 01.01.01
+US 01.01.01 - 2 points
  
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN), so that the borrowers know the information about the book they are borrowing.
 
-US 01.02.01 
+US 01.02.01 - 5 points
 
 As an owner, I want the book description by scanning it off the book (at least the ISBN), so that it is easier for me to input the description.
 
-US 01.03.01
+US 01.03.01 - 1 point
 
 As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed. This is done so that both the owner knows what is happening to each of their books and the borrower can tell if they were approved to borrow a book / need to return a book.
 
-US 01.04.01
+US 01.04.01 - 2 points
 
 As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers so that the owner can track what is happening to all their books.
 
-US 01.05.01
+US 01.05.01 - 2 points
 
 As an owner, I want to view a list of all my books, filtered by status so that I know exactly what is going on with each of my books.
 
-US 01.06.01
+US 01.06.01 - 2 points
 
 As an owner, I want to view and edit a book description in my books, so that I can fix any typos or add any information about an existing book I own.
 
-US 01.07.01
+US 01.07.01 - 2 points
 
 As an owner, I want to delete a book in my books, so that I do not have to lend out a book I do not want to lend out.
 
 **User profile**
 
-US 02.01.01
+US 02.01.01 - 3 points
 
 As an owner or borrower, I want a profile with a unique username and my contact information, so that I can be identified, contacted, and authenticated.
 
-US 02.02.01
+US 02.02.01 - 3 points
 
 As an owner or borrower, I want to edit the contact information in my profile, so that if / when I change my contact information I will be able update that information.
 
-US 02.03.01
+US 02.03.01 - 3 points
 
 As an owner or borrower, I want to retrieve and show the profile of a presented username, so that I can contact the owner or borrower about borrowing or lending a book.
 
 **Searching**
 
-US 03.01.01
+US 03.01.01 - 5 points
 
 As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords, so that I can find a book that I want to borrow directly without going through all the available listings.
 
-US 03.02.01
+US 03.02.01 - 3 points
 
 As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status, so that I can find specific available books to borrow. 
 
 **Requesting**
 
-US 04.01.01
+US 04.01.01 - 2 points
 
 As a borrower, I want to request a book that is not currently accepted or borrowed, so that the owner can potentially lend the book to me.
 
-US 04.02.01
+US 04.02.01 - 3 points
 
 As a borrower, I want to view a list of books I have requested, each book with its description, and owner username, so that I know what are the books I have requested to borrow so far.
 
-US 04.03.01
+US 04.03.01 - 3 points
 
 As an owner, I want to be notified of a request, so that I know that someone wants to borrow a book I own.
 
-US 04.04.01
+US 04.04.01 - 3 points
 
 As an owner, I want to view all the requests on one of my books, so that I can choose who to lend the book to.
 
 **Accepting**
 
-US 05.01.01
+US 05.01.01 - 3 points
 
 As an owner, I want to accept a request on one of my books. (Any other requests are declined.) This is done so that I can lend a book to a specific borrower.
 
-US 05.02.01
+US 05.02.01 - 3 points
 
 As an owner, I want to decline a request on one of my books so that I do not have to lend the book to a borrower I do not want to lend to.
 
-US 05.03.01
+US 05.03.01 - 2 points
 
 As a borrower, I want to be notified of an accepted request so that I know when to contact the owner about actually borrowing the book.
 
-US 05.04.01
+US 05.04.01 - 3 points
 
 As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so that I know what books I have requested have been accepted so far.
 
