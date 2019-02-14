@@ -162,5 +162,3 @@ US 10.04.02
 
 As a borrower, I want to view a owner's reviews on their profile as full length reviews so that I can determine the quality of the owner.
 
-to do:
-describe, using user stories and detailed textual use cases, the tasks for specifically the "wow" feature
