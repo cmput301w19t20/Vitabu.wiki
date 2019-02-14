@@ -1,7 +1,3 @@
-Format:
-0. user story
-     - rationale/ use case
-
 **Books**
 
 US 01.01.01
