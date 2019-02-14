@@ -90,11 +90,11 @@ As a borrower, I want to view a list of books I have requested that are accepted
 
 **Borrowing**
 
-US 06.01.01
+US 06.01.01 - 5 points
 
 As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed so that there is concrete proof to the system that the book has been borrowed.
 
-US 06.02.01
+US 06.02.01 - 
 
 As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it so that I have concrete proof to the system that I now have the book.
 
