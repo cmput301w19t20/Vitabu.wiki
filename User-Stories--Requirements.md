@@ -138,6 +138,23 @@ As a borrower, I want to view the geo location of where to receive a book I will
 
 **"Wow" feature - Owner and Borrower Reviews**
 
+US 10.01.01
+As an owner, I want to review a borrower after they return my book so that I can leave feedback for other owners to see.
+
+US 10.02.01
+As a borrower, I want to review a owner after I return their book so that I can leave feedback for other borrowers to see.
+
+US 10.03.01
+As an owner, I want to view a borrower's reviews on their profile as an average star rating so that I can determine the quality of the borrower. 
+
+US 10.03.02
+As an owner, I want to view a borrower's reviews on their profile as full length reviews so that I can determine the quality of the borrower.
+
+US 10.04.01
+As a borrower, I want to view a owner's reviews on their profile as an average star rating so that I can quickly determine the quality of the owner.
+
+US 10.04.02
+As a borrower, I want to view a owner's reviews on their profile as full length reviews so that I can determine the quality of the owner.
 
 to do:
 describe, using user stories and detailed textual use cases, the tasks for specifically the "wow" feature
