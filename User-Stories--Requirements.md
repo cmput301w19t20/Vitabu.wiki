@@ -94,71 +94,71 @@ US 06.01.01 - 5 points
 
 As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed so that there is concrete proof to the system that the book has been borrowed.
 
-US 06.02.01 - 
+US 06.02.01 - 5 points
 
 As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it so that I have concrete proof to the system that I now have the book.
 
-US 06.03.01
+US 06.03.01 - 3 points
 
 As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I know which book to return to whom.
 
 **Returning**
 
-US 07.01.01
+US 07.01.01 - 5 points
 
 As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available so that there is concrete proof to the system that I returned a book.
 
-US 07.02.01
+US 07.02.01 - 5 points
 
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so that there is concrete proof to the system that the book has been returned.
 
 **Photographs**
 
-US 08.01.01
+US 08.01.01 - 5 points
 
 As an owner, I want to optionally attach a photograph to a book of mine so that the borrowers can see the condition of the book I am lending out.
 
-US 08.02.01
+US 08.02.01 - 5 points
 
 As an owner, I want to delete any attached photograph for a book of mine so that the users cannot see the condition of the book I am lending out anymore.
 
-US 08.03.01
+US 08.03.01 - 5 points
 
 As an owner or borrower, I want to view any attached photograph for a book so that I know what exact photograph I have associated with the book already.
 
 **Location**
 
-US 09.01.01
+US 09.01.01 - 5 points
 
 As an owner, I want to specify a geo-location on a map of where to receive a book when I accept a request on the book so that the borrower and I can meet in a specific location to complete the lending process.
 
-US 09.02.01
+US 09.02.01 - 5 points
 
 As a borrower, I want to view the geo location of where to receive a book I will be borrowing so that I know where to go to meet the owner and complete the borrowing process.
 
 **"Wow" feature - Owner and Borrower Reviews**
 
-US 10.01.01
+US 10.01.01 - 3 points
 
 As an owner, I want to review a borrower after they return my book so that I can leave feedback for other owners to see.
 
-US 10.02.01
+US 10.02.01 - 3 points
 
 As a borrower, I want to review a owner after I return their book so that I can leave feedback for other borrowers to see.
 
-US 10.03.01
+US 10.03.01 - 2 points
 
 As an owner, I want to view a borrower's reviews on their profile as an average star rating so that I can determine the quality of the borrower. 
 
-US 10.03.02
+US 10.03.02 - 5 points
 
 As an owner, I want to view a borrower's reviews on their profile as full length reviews so that I can determine the quality of the borrower.
 
-US 10.04.01
+US 10.04.01 - 3 points
 
 As a borrower, I want to view a owner's reviews on their profile as an average star rating so that I can quickly determine the quality of the owner.
 
-US 10.04.02
+US 10.04.02 - 5 points
 
 As a borrower, I want to view a owner's reviews on their profile as full length reviews so that I can determine the quality of the owner.
 
