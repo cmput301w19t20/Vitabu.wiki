@@ -32,7 +32,7 @@ As an owner, I want to delete a book in my books, so that I do not have to lend 
 
 US 02.01.01 - 3 points - Not Complete
 
-As an owner or borrower, I want a profile with a unique username and my contact information, so that I can be identified, contacted, and authenticated.
+As an owner or borrower, I want a profile with a unique username and my contact information, so that I can be identified, and contacted.
 
 US 02.02.01 - 3 points - Not Complete
 
