@@ -33,3 +33,6 @@
 Some UI elements are modelled after renown applications:
 1. [Facebook](https://www.facebook.com/)
 2. [Instagram](https://www.instagram.com/)
+
+Some interactions between "owner" and "borrower" modelled after:
+1. [Airbnb](https://www.airbnb.ca/)
