@@ -1,0 +1,1 @@
+Vitabu is an Open Source application available under the GNU General Public License. The software is available for reuse and/or modification in compliance with [these](https://www.gnu.org/licenses/) terms. 
