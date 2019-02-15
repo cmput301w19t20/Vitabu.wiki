@@ -7,7 +7,6 @@
 |**Scan** | any user can scan the [ISBN](https://www.amazon.ca/gp/seller/asin-upc-isbn-info.html) (International Standard Book Number) barcode, typically provided on the back of the book, to retrieve information in relation to said book. A scan will be accomplished by using the integrated camera in the user's smart device. For more information on the usage of barcode scanning visit [this](https://www.scandit.com/utilizing-smartphone-based-barcode-scanning-in-the-enterprise-a-series-of-usage-scenarios/) link.|
 
 # **Information Sources**
-The main links should contain only the android development tutorials, firebase tutorials, any other tutorials, scan api tutorials, geolocation api tutorials. Also add a couple links to apps that are useful / good in this case.
 
 **Firebase Integration** 
 
