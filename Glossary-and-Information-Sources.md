@@ -28,3 +28,9 @@ The main links should contain only the android development tutorials, firebase t
 **Geolocation Integration**
 
 1. [Mapbox](https://docs.mapbox.com/android/navigation/overview/)
+
+# **References**
+
+Some UI elements are modelled after renown applications:
+1. [Facebook](https://www.facebook.com/)
+2. [Instagram](https://www.instagram.com/)
