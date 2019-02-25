@@ -1,0 +1,1 @@
+The UML class diagram can be found ![here.](https://github.com/cmput301w19t20/Vitabu/tree/master/UML/VitabuUML.png)
