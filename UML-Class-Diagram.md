@@ -1,1 +1,1 @@
-The UML class diagram can be found ![here.](https://raw.githubusercontent.com/davidowe/cmput301w19t20/Vitabu/tree/master/UML/VitabuUML.png)
+The UML class diagram can be found ![here.](https://user-images.githubusercontent.com/39063746/53311569-9fcbc380-386e-11e9-8778-92f15f9d7439.png)
