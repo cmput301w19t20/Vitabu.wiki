@@ -1,0 +1,2 @@
+# Use Case for User story 10.01.01 - 10.04.02
+![](https://github.com/cmput301w19t20/Vitabu/blob/master/UI_Diagram/use%20case%20diagram.png?raw=true)
