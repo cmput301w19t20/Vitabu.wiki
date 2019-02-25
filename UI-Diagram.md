@@ -1,1 +1,1 @@
-The UI Diagram can be found [here](https://drive.google.com/file/d/1ebex3KXVz9Nw3F_wvl2u50SQhtDcN4-0/view?usp=sharing)
+The UI Diagram ![ui_diagram](https://user-images.githubusercontent.com/39063746/53311669-005b0080-386f-11e9-9059-abae39e8edab.png)
