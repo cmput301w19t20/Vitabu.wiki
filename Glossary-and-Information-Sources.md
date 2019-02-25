@@ -6,6 +6,7 @@
 |**Borrower** | a user that wishes to acquire a book for a limited period of time from another user in possession of said book. For a supplementary definition, refer to subject 1(a) [here](https://www.merriam-webster.com/dictionary/borrower).|
 |**Scan** | any user can scan the [ISBN](https://www.amazon.ca/gp/seller/asin-upc-isbn-info.html) (International Standard Book Number) barcode, typically provided on the back of the book, to retrieve information in relation to said book. A scan will be accomplished by using the integrated camera in the user's smart device. For more information on the usage of barcode scanning visit [this](https://www.scandit.com/utilizing-smartphone-based-barcode-scanning-in-the-enterprise-a-series-of-usage-scenarios/) link.|
 |**Borrow Record** | a record which keeps track of the information regarding a book borrowing transaction. This record includes which book is being borrowed, the owner of the book, the borrower of the book, as well as the location and date the initial transaction occurred at. Both the owner and borrower should have a copy of this record.|
+|**Location** | a location consists of a country, a province or its equivalent (i.e. state, territory, etc.), a city, and an address. Each of these should be consistent with each other, as in the country should contain the province which contains the city which contains the address.|
 
 # **Information Sources**
 
