@@ -162,3 +162,11 @@ US 10.04.02 - 5 points - Not Complete
 
 As a borrower, I want to view a owner's reviews on their profile as full length reviews so that I can determine the quality of the owner.
 
+US 10.05.01 - 8 points - Not Complete
+
+As a borrower, I want to view reviews of a provided book from a reputable website so that I can decide if I should that book or not.
+
+US 10.05.02 - 8 points - Not Complete
+
+As an owner, I want to be able to provide book reviews for any of my books from a reputable website by scanning the ISBN so that the borrowers can decide if they want to borrow the book I am offering or not.
+
