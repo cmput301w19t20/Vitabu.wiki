@@ -22,6 +22,8 @@
 
 1. [A link to all UI needs!](https://developer.android.com/guide/topics/ui/)
 
+2. [Creating custom RecyclerView adapter](https://docs.microsoft.com/en-us/xamarin/android/user-interface/layouts/recycler-view/recyclerview-example)
+
 **Scan API Integration**
 
 1. [Barcode scanning](https://code.tutsplus.com/tutorials/android-sdk-create-a-barcode-reader--mobile-17162) (using Zebra Crossing library)
