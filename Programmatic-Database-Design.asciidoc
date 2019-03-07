@@ -31,7 +31,7 @@ Here is the basic database design that we will use when writing to the Firebase 
      "owner" : "owner_id",
      "borrower" : "borrower_id",
      "ISBN" : 123456789,
-     "transaction_date" : "yyyy/MM/DD"
-     "approved"
+     "transaction_date" : "yyyy/MM/DD",
+     "approved" : false
    }
  }
