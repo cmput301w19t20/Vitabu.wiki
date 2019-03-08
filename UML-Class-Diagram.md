@@ -1,1 +1,1 @@
-The UML class diagram![vitabuUML](https://user-images.githubusercontent.com/39063746/53311569-9fcbc380-386e-11e9-8778-92f15f9d7439.png)
+The UML class diagram![VitabuUML](https://user-images.githubusercontent.com/39063746/54057921-910bd780-41b1-11e9-8799-52a46582e3d7.png)
