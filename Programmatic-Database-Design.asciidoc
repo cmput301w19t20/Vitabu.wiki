@@ -1,37 +1,64 @@
 Here is the basic database design that we will use when writing to the Firebase Realtime Database 
 
  "users" : {
-   "user" : {
-     "name" : "string",
-     "id" : "user_id",
-     "email" : "email_address",
-     "location" : "general location or city"
+   *the user name* : {
+     "userid" : String,
+     "location" : Location,
+     "userName" : String,
+     "ownerRating" : int,
+     "borrowerRating" : int,
+     "booksOwned" : int,
+     "booksBorrowed" : int,
+     "joinDate" : Date,
+     "email" : String
    }
  },
+ "usernames" : {
+    *the user name* : "the user id"
+ },
+ "firebaseUsers" : {
+   *the user name* : FirebaseUser
+ }
  "books" : {
-   "book": {
-     "title" : "temp_title",
-     "author" : "temp_author",
-     "ISBN" : 123456789,
-     "owner" : "owner_id",
-     "status" : "temp_status"
+   *the book id* : {
+     "title" : String,
+     "author" : String,
+     "ISBN" : int,
+     "status" : String,
+     "ownerid" : String,
+     "description" : String,
+     "bookid" : String
    }
  },
  "reviews" : {
-   "review" : {
-     "owner" : "owner_id",
-     "borrower" : "borrower_id",
-     "date" : "yyyy/MM/DD",
-     "rating" : 5,
-     "body" : "text_for_review"
+   *the review id* : {
+     "reviewid" : String,
+     "ownerName" : String,
+     "borrowerName" : String,
+     "date" : Date,
+     "rating" : int,
+     "body" : String
    }
  },
  "transactions" : {
-   "transaction" : {
-     "owner" : "owner_id",
-     "borrower" : "borrower_id",
-     "ISBN" : 123456789,
-     "transaction_date" : "yyyy/MM/DD",
-     "approved" : false
+   *the record id* : {
+     "ownerName" : String,
+     "borrowerName" : String,
+     "ISBN" : int,
+     "dateBorrowed" : Date,
+     "pickUpLocation" : Location,
+     "approved" : false,
+     "recordid" : String
+   }
+ },
+ "notifications" : {
+   *the notification id* : {
+     "date" : Date,
+     "title" : String,
+     "message" : String,
+     "type" : String,
+     "seen" : boolean,
+     "userName" : String,
+     "notificationid" : String
    }
  }
