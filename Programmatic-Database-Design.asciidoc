@@ -16,9 +16,6 @@ Here is the basic database design that we will use when writing to the Firebase 
  "usernames" : {
     *the user name* : "the user id"
  },
- "firebaseUsers" : {
-   *the user name* : FirebaseUser
- }
  "books" : {
    *the book id* : {
      "title" : String,
@@ -40,7 +37,7 @@ Here is the basic database design that we will use when writing to the Firebase 
      "body" : String
    }
  },
- "transactions" : {
+ "borrowrecords" : {
    *the record id* : {
      "ownerName" : String,
      "borrowerName" : String,
