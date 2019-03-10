@@ -34,7 +34,9 @@ Here is the basic database design that we will use when writing to the Firebase 
      "borrowerName" : String,
      "date" : Date,
      "rating" : int,
-     "body" : String
+     "body" : String,
+     "reviewFrom" : "the username of the user that the review is written by",
+     "reviewTo" : "the username of the user that the review is written for"
    }
  },
  "borrowrecords" : {
