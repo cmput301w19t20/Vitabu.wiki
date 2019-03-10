@@ -1,10 +1,10 @@
 **Books**
 
-US 01.01.01 - 2 points - Not Complete
+US 01.01.01 - 2 points - Complete
  
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN), so that the borrowers know the information about the book they are borrowing.
 
-US 01.02.01 - 5 points - Not Complete
+US 01.02.01 - 5 points - Complete
 
 As an owner, I want the book description by scanning it off the book (at least the ISBN), so that it is easier for me to input the description.
 
