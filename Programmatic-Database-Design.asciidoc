@@ -41,7 +41,7 @@ Here is the basic database design that we will use when writing to the Firebase 
    *the record id* : {
      "ownerName" : String,
      "borrowerName" : String,
-     "ISBN" : int,
+     "bookid" : String,
      "dateBorrowed" : Date,
      "pickUpLocation" : Location,
      "approved" : false,
