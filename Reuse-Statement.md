@@ -7,6 +7,6 @@ The following were used in the development of Vitabu:
 
 * “API.” Goodreads, Goodreads, www.goodreads.com/api/index#book_links.
 
-* “Installation & Setup on Android  |  Firebase Realtime Database  |  Firebase.” Google, Google, firebase.google.com/docs/database/android/start.
+* “Installation & Setup on Android  |  Firebase Realtime Database  |  Firebase.” Google, Google, https://firebase.google.com/docs/database/android/start.
 
-* “Easily Add Sign-in to Your Android App with FirebaseUI  |  Firebase.” Google, Google, firebase.google.com/docs/auth/android/firebaseui.
+* “Easily Add Sign-in to Your Android App with FirebaseUI  |  Firebase.” Google, Google, https://firebase.google.com/docs/auth/android/firebaseui.
