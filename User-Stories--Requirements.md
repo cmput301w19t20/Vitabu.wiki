@@ -98,7 +98,7 @@ US 06.02.01 - 5 points - Not Complete
 
 As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it so that I have concrete proof to the system that I now have the book.
 
-US 06.03.01 - 3 points - Not Complete
+US 06.03.01 - 3 points - Complete
 
 As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I know which book to return to whom.
 
