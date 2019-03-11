@@ -8,15 +8,15 @@ US 01.02.01 - 5 points - Complete
 
 As an owner, I want the book description by scanning it off the book (at least the ISBN), so that it is easier for me to input the description.
 
-US 01.03.01 - 1 point - Not Complete
+US 01.03.01 - 1 point - Complete
 
 As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed. This is done so that both the owner knows what is happening to each of their books and the borrower can tell if they were approved to borrow a book / need to return a book.
 
-US 01.04.01 - 2 points - Not Complete
+US 01.04.01 - 2 points - Complete
 
 As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers so that the owner can track what is happening to all their books.
 
-US 01.05.01 - 2 points - Not Complete
+US 01.05.01 - 2 points - Complete
 
 As an owner, I want to view a list of all my books, filtered by status so that I know exactly what is going on with each of my books.
 
@@ -30,7 +30,7 @@ As an owner, I want to delete a book in my books, so that I do not have to lend 
 
 **User profile**
 
-US 02.01.01 - 3 points - Not Complete
+US 02.01.01 - 3 points - Complete
 
 As an owner or borrower, I want a profile with a unique username and my contact information, so that I can be identified, and contacted.
 
@@ -58,7 +58,7 @@ US 04.01.01 - 2 points - Complete
 
 As a borrower, I want to request a book that is not currently accepted or borrowed, so that the owner can potentially lend the book to me.
 
-US 04.02.01 - 3 points - Not Complete
+US 04.02.01 - 3 points - Complete
 
 As a borrower, I want to view a list of books I have requested, each book with its description, and owner username, so that I know what are the books I have requested to borrow so far.
 
