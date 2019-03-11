@@ -1,0 +1,12 @@
+The following were used in the development of Vitabu:
+* Google Developers. “Barcode Detection with the Mobile Vision API.” Google, Google, 24 Oct. 2017, codelabs.developers.google.com/codelabs/bar-codes/.
+
+* Inducesmile. "Android Camera2 API Example." Inducesmile, https://inducesmile.com/android/android-camera2-api-example-tutorial/
+
+* Suragch. "Simple Android RecyclerView example" Stackoverflow, 14 Nov. 2016, https://stackoverflow.com/questions/40584424/simple-android-recyclerview-example
+
+* “API.” Goodreads, Goodreads, www.goodreads.com/api/index#book_links.
+
+* “Installation & Setup on Android  |  Firebase Realtime Database  |  Firebase.” Google, Google, firebase.google.com/docs/database/android/start.
+
+* “Easily Add Sign-in to Your Android App with FirebaseUI  |  Firebase.” Google, Google, firebase.google.com/docs/auth/android/firebaseui.
