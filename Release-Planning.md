@@ -30,14 +30,6 @@ There will be deliverables due at the end of the reading week. They are:
 **Requirements for 11/03/2019**
 
 By 11/03/2019, all deliverables listed in part 4 will be done.
-Left to do:
--US 05.01.01
-
--US 05.02.01
-
--US 05.03.01
-
--US 05.04.01
 
 
 **Requirements for 15/03/2019**
