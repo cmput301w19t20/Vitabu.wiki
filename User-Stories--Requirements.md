@@ -80,11 +80,11 @@ US 05.02.01 - 3 points - Not Complete
 
 As an owner, I want to decline a request on one of my books so that I do not have to lend the book to a borrower I do not want to lend to.
 
-US 05.03.01 - 2 points - Not Complete
+US 05.03.01 - 2 points - Complete
 
 As a borrower, I want to be notified of an accepted request so that I know when to contact the owner about actually borrowing the book.
 
-US 05.04.01 - 3 points - Not Complete
+US 05.04.01 - 3 points - Complete
 
 As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so that I know what books I have requested have been accepted so far.
 
