@@ -66,7 +66,7 @@ US 04.03.01 - 3 points - Complete
 
 As an owner, I want to be notified of a request, so that I know that someone wants to borrow a book I own.
 
-US 04.04.01 - 3 points - Not Complete
+US 04.04.01 - 3 points - Complete
 
 As an owner, I want to view all the requests on one of my books, so that I can choose who to lend the book to.
 
