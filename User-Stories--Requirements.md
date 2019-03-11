@@ -150,7 +150,7 @@ US 10.03.01 - 2 points - Not Complete
 
 As an owner, I want to view a borrower's reviews on their profile as an average star rating so that I can determine the quality of the borrower. 
 
-US 10.03.02 - 5 points - Not Complete
+US 10.03.02 - 5 points - Complete
 
 As an owner, I want to view a borrower's reviews on their profile as full length reviews so that I can determine the quality of the borrower.
 
@@ -158,7 +158,7 @@ US 10.04.01 - 3 points - Not Complete
 
 As a borrower, I want to view a owner's reviews on their profile as an average star rating so that I can quickly determine the quality of the owner.
 
-US 10.04.02 - 5 points - Not Complete
+US 10.04.02 - 5 points - Complete
 
 As a borrower, I want to view a owner's reviews on their profile as full length reviews so that I can determine the quality of the owner.
 
