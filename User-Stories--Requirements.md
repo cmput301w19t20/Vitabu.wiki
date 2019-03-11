@@ -34,7 +34,7 @@ US 02.01.01 - 3 points - Complete
 
 As an owner or borrower, I want a profile with a unique username and my contact information, so that I can be identified, and contacted.
 
-US 02.02.01 - 3 points - Not Complete
+US 02.02.01 - 3 points - Complete
 
 As an owner or borrower, I want to edit the contact information in my profile, so that if / when I change my contact information I will be able update that information.
 
