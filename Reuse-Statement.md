@@ -1,5 +1,5 @@
 The following were used in the development of Vitabu:
-* Google Developers. “Barcode Detection with the Mobile Vision API.” Google, Google, 24 Oct. 2017, codelabs.developers.google.com/codelabs/bar-codes/.
+* Google Developers. “Barcode Detection with the Mobile Vision API.” Google, Google, 24 Oct. 2017, https://codelabs.developers.google.com/codelabs/bar-codes/.
 
 * Inducesmile. "Android Camera2 API Example." Inducesmile, https://inducesmile.com/android/android-camera2-api-example-tutorial/
 
