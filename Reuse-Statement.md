@@ -11,4 +11,4 @@ The following were used in the development of Vitabu:
 
 * “Easily Add Sign-in to Your Android App with FirebaseUI  |  Firebase.” Google, Google, https://firebase.google.com/docs/auth/android/firebaseui.
 
-* CurtJReesCurtJRees 2, et al. “RecyclerView OnClick.” Stack Overflow, stackoverflow.com/questions/24471109/recyclerview-onclick.
+* CurtJReesCurtJRees 2, et al. “RecyclerView OnClick.” Stack Overflow, https://stackoverflow.com/questions/24471109/recyclerview-onclick.
