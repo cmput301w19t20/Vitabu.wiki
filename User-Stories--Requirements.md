@@ -20,7 +20,7 @@ US 01.05.01 - 2 points - Complete
 
 As an owner, I want to view a list of all my books, filtered by status so that I know exactly what is going on with each of my books.
 
-US 01.06.01 - 2 points - Not Complete
+US 01.06.01 - 2 points - Complete
 
 As an owner, I want to view and edit a book description in my books, so that I can fix any typos or add any information about an existing book I own.
 
