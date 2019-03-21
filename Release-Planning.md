@@ -71,3 +71,10 @@ By 11/03/2019, all deliverables listed in part 4 will be done.
 -US 10.04.01
 
 -US 03.01.01
+
+**Tasks for 27/03/2019**
+-Clean up code
+
+-Update javadocs
+
+-Improve UI (make it pretty)
