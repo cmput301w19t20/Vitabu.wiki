@@ -16,3 +16,5 @@ The following were used in the development of Vitabu:
 * Google, Google, https://developers.google.com/maps/documentation/android-sdk/map.
 
 * “Location Data.” Google, Google, developers.google.com/maps/documentation/android-sdk/location.
+
+* "Passing an arraylist of arbitrary type through android intent" Hiren Patel, Stack Overflow, https://stackoverflow.com/questions/5374546/passing-arraylist-through-intent
