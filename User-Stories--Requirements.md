@@ -44,11 +44,11 @@ As an owner or borrower, I want to retrieve and show the profile of a presented 
 
 **Searching**
 
-US 03.01.01 - 5 points - Not Complete
+US 03.01.01 - 5 points - Complete
 
 As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords, so that I can find a book that I want to borrow directly without going through all the available listings.
 
-US 03.02.01 - 3 points - Not Complete
+US 03.02.01 - 3 points - Complete
 
 As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status, so that I can find specific available books to borrow. 
 
