@@ -53,11 +53,11 @@ By 11/03/2019, all deliverables listed in part 4 will be done.
 
 -US 07.02.01
 
--US 08.01.01
+-US 08.01.01 ✔️
 
--US 08.02.01
+-US 08.02.01 ✔️
 
--US 08.03.01
+-US 08.03.01 ✔️
 
 
 **Requirements for 22/03/2019**
