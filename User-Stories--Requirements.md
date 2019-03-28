@@ -24,7 +24,7 @@ US 01.06.01 - 2 points - Complete
 
 As an owner, I want to view and edit a book description in my books, so that I can fix any typos or add any information about an existing book I own.
 
-US 01.07.01 - 2 points - Not Complete
+US 01.07.01 - 2 points - Complete
 
 As an owner, I want to delete a book in my books, so that I do not have to lend out a book I do not want to lend out.
 
@@ -114,25 +114,25 @@ As an owner, I want to receive a returned book by scanning the book ISBN code to
 
 **Photographs**
 
-US 08.01.01 - 5 points - Not Complete
+US 08.01.01 - 5 points - Complete
 
 As an owner, I want to optionally attach a photograph to a book of mine so that the borrowers can see the condition of the book I am lending out.
 
-US 08.02.01 - 5 points - Not Complete
+US 08.02.01 - 5 points - Complete
 
 As an owner, I want to delete any attached photograph for a book of mine so that the users cannot see the condition of the book I am lending out anymore.
 
-US 08.03.01 - 5 points - Not Complete
+US 08.03.01 - 5 points - Complete
 
 As an owner or borrower, I want to view any attached photograph for a book so that I know what exact photograph I have associated with the book already.
 
 **Location**
 
-US 09.01.01 - 5 points - Not Complete
+US 09.01.01 - 5 points - Complete
 
 As an owner, I want to specify a geo-location on a map of where to receive a book when I accept a request on the book so that the borrower and I can meet in a specific location to complete the lending process.
 
-US 09.02.01 - 5 points - Not Complete
+US 09.02.01 - 5 points - Complete
 
 As a borrower, I want to view the geo-location of where to receive a book I will be borrowing so that I know where to go to meet the owner and complete the borrowing process.
 
