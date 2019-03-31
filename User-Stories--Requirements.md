@@ -76,7 +76,7 @@ US 05.01.01 - 3 points - Complete
 
 As an owner, I want to accept a request on one of my books. (Any other requests are declined.) This is done so that I can lend a book to a specific borrower.
 
-US 05.02.01 - 3 points - Not Complete
+US 05.02.01 - 3 points - Complete
 
 As an owner, I want to decline a request on one of my books so that I do not have to lend the book to a borrower I do not want to lend to.
 
