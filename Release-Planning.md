@@ -36,20 +36,20 @@ By 11/03/2019, all deliverables listed in part 4 will be done.
 
 -US 0.1.06.01 ✔️
 
--US 01.07.01
+-US 01.07.01 ✔️
 
--US 03.02.01
+-US 03.02.01 ✔️
 
 -US 04.04.01 ✔️
 
--US 09.01.01
+-US 09.01.01 ✔️
 
--US 09.02.01
+-US 09.02.01 ✔️
 
 
 **Requirements for 18/03/2019**
 
--US 07.01.01
+-US 07.01.01 
 
 -US 07.02.01
 
@@ -70,7 +70,7 @@ By 11/03/2019, all deliverables listed in part 4 will be done.
 
 -US 10.04.01
 
--US 03.01.01
+-US 03.01.01 ✔️
 
 **Tasks for 27/03/2019**
 
