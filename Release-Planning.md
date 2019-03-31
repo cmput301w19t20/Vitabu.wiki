@@ -62,13 +62,13 @@ By 11/03/2019, all deliverables listed in part 4 will be done.
 
 **Requirements for 22/03/2019**
 
--US 10.01.01
+-US 10.01.01 ✔️
 
--US 10.02.01
+-US 10.02.01 ✔️
 
--US 10.03.01
+-US 10.03.01 ✔️
 
--US 10.04.01
+-US 10.04.01 ✔️
 
 -US 03.01.01 ✔️
 
