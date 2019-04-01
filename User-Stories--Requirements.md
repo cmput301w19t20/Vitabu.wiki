@@ -90,11 +90,11 @@ As a borrower, I want to view a list of books I have requested that are accepted
 
 **Borrowing**
 
-US 06.01.01 - 5 points - Not Complete
+US 06.01.01 - 5 points - Complete
 
 As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed so that there is concrete proof to the system that the book has been borrowed.
 
-US 06.02.01 - 5 points - Not Complete
+US 06.02.01 - 5 points - Complete
 
 As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it so that I have concrete proof to the system that I now have the book.
 
@@ -104,11 +104,11 @@ As a borrower, I want to view a list of books I am borrowing, each book with its
 
 **Returning**
 
-US 07.01.01 - 5 points - Not Complete
+US 07.01.01 - 5 points - Complete
 
 As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available so that there is concrete proof to the system that I returned a book.
 
-US 07.02.01 - 5 points - Not Complete
+US 07.02.01 - 5 points - Complete
 
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so that there is concrete proof to the system that the book has been returned.
 
@@ -138,15 +138,15 @@ As a borrower, I want to view the geo-location of where to receive a book I will
 
 **"Wow" feature - Owner and Borrower Reviews**
 
-US 10.01.01 - 3 points - Not Complete
+US 10.01.01 - 3 points - Complete
 
 As an owner, I want to review a borrower after they return my book so that I can leave feedback for other owners to see.
 
-US 10.02.01 - 3 points - Not Complete
+US 10.02.01 - 3 points - Complete
 
 As a borrower, I want to review a owner after I return their book so that I can leave feedback for other borrowers to see.
 
-US 10.03.01 - 2 points - Not Complete
+US 10.03.01 - 2 points - Complete
 
 As an owner, I want to view a borrower's reviews on their profile as an average star rating so that I can determine the quality of the borrower. 
 
@@ -154,7 +154,7 @@ US 10.03.02 - 5 points - Complete
 
 As an owner, I want to view a borrower's reviews on their profile as full length reviews so that I can determine the quality of the borrower.
 
-US 10.04.01 - 3 points - Not Complete
+US 10.04.01 - 3 points - Complete
 
 As a borrower, I want to view a owner's reviews on their profile as an average star rating so that I can quickly determine the quality of the owner.
 
