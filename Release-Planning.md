@@ -49,9 +49,9 @@ By 11/03/2019, all deliverables listed in part 4 will be done.
 
 **Requirements for 18/03/2019**
 
--US 07.01.01 
+-US 07.01.01 ✔️
 
--US 07.02.01
+-US 07.02.01 ✔️
 
 -US 08.01.01 ✔️
 
@@ -74,8 +74,8 @@ By 11/03/2019, all deliverables listed in part 4 will be done.
 
 **Tasks for 27/03/2019**
 
--Clean up code
+-Clean up code ✔️
 
--Update javadocs
+-Update javadocs ✔️
 
--Improve UI (make it pretty)
+-Improve UI (make it pretty) ✔️
