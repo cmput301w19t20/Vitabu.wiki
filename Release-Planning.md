@@ -79,3 +79,11 @@ By 11/03/2019, all deliverables listed in part 4 will be done.
 -Update javadocs ✔️
 
 -Improve UI (make it pretty) ✔️
+
+**Tasks for the future**
+
+-Use the Database Singleton more than we already are (i.e. place image loading into there)
+
+-Improve UI more.
+
+-Improve efficiency of the database design to potentially decrease costs at scale. 
